@@ -1,0 +1,39 @@
+@startuml Look at animation
+!include utils.puml
+
+$apply_common_settings()
+
+!$anim_id = $var("animáció azonosító")
+!$processed_anim = "feldolgozott animáció"
+
+$mainframe("Animáció megtekintése")
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+participant "p: Parser" as p
+
+note over w, p: $logged_note
+
+[->w: Animáció megtekintése \n($anim_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> anim
+        activate anim
+
+        ref over anim: $is_entitled_ref
+        
+        anim -> anim: Nyers animáció lekérdezése
+            activate anim
+            deactivate anim
+
+        anim -> p: Nyers animáció feldolgozása
+            activate p
+            note right of p: Feldolgozási hiba nem fordulhat elő, \nmert a feltöltéskor a validálás megtörtént
+            return $var($processed_anim)
+
+        return $var($processed_anim)
+
+return $success($processed_anim)
+@enduml

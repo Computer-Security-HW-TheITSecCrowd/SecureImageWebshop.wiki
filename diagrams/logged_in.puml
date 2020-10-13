@@ -1,0 +1,22 @@
+@startuml Is customer logged in?
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe($is_logged_in_ref)
+
+participant "w: Webszerver" as w
+participant "auth:\nAuthentikációs komponens" as auth
+
+!$logged_in = $var("bejelentkezett-e")
+
+[->w: Fájl feltöltés $eol()(felhasználó, fájl)
+activate w
+    w -> auth: Be van jelentkezve $eol()($user_id)?
+        activate auth
+        return $logged_in
+
+    alt $logged_in == NEM
+        w-->[ : $fail()
+    end
+@enduml

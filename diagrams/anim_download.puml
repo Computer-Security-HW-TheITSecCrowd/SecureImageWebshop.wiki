@@ -1,0 +1,36 @@
+@startuml Download animation
+!include utils.puml
+
+$apply_common_settings()
+
+!$user_id = $var("felhasználói azonosító")
+!$file_id = $var("fájl azonosító")
+
+participant "w: Webszerver" as w
+participant "k: Képkezelő" as k
+
+note over w, k: $logged_note
+
+[->w: Fájl letöltése $eol()($user_id, $eol()$file_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> k: 
+        activate k
+
+        ref over anim: $is_entitled_ref
+
+        k -> k: Megvásárolta-e $eol()($user_id, $eol()$file_id)
+            activate k
+            deactivate k
+
+        alt hiba 
+            w <-- k: A lekérdezés meghiúsult
+            [<--w: Sikertelen lekérdezés
+        end
+
+        return $var("nyers kép")
+
+    return $success("feldolgozott kép")
+@enduml

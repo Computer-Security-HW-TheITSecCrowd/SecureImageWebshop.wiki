@@ -1,0 +1,25 @@
+@startuml Is entitled to sth?
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe($is_entitled_ref)
+
+participant "k: Komponens" as k
+participant "hk:\nHozzáférési komponens" as hk
+
+note over k, hk: Minden tevékenység naplózva
+
+!$entitled = $var("jogosult-e")
+
+activate k
+k -> hk: Megfelelő jogosultséga van a felhasználónak $eol()($user_id)
+    activate hk
+    return $entitled
+
+alt $entitled
+    [<--k: $fail("nincs megfelelő jogosultság")
+end
+
+deactivate k
+@enduml

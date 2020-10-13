@@ -1,0 +1,49 @@
+@startuml Registration
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe("Regisztráció")
+
+participant "auth:\nAuthentikációs komponens" as auth
+participant "f:\nFelhasználó adatkezelő" as f
+
+note over auth, f: $logged_note
+
+!$pass = $var("jelszó")
+!$valid= $var("érvénye-e")
+
+[-> auth: Regisztráció\n($user_id, $pass)
+    activate auth
+
+    auth -> auth: Adatok validálása (felhasználónév, $pass)
+        activate auth
+
+        auth -> f: Létezik-e a\nfelhasználó név ($user_id)
+            activate f
+            return létezik-e
+
+        auth -> auth: Megfelel-e a jelszó a policy-nak ($pass)?
+            activate auth
+            deactivate auth
+
+        return $valid
+
+    alt $valid == NEM
+        auth-->[: Kérés elutasítva
+    end
+
+    auth -> auth: Regisztráció megvalósítása
+        activate auth
+
+        auth -> auth: Biztonságos tárolás megvalósítása
+            activate auth
+            deactivate auth
+
+        auth -> f: Adatok mentése
+            activate f
+            return
+        deactivate auth
+
+    return $success()
+@enduml

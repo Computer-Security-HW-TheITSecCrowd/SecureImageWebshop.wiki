@@ -1,0 +1,40 @@
+@startuml Upload animation
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe("Animáció feltöltése")
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+participant "p: Parser" as p
+
+!$caff_file = $var("CAFF fájl")
+!$valid = $var("valid-e")
+
+[->w: Animáció feltöltése $eol()($user_id, $caff_file)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> p: Animációs fájl validálása $eol()($caff_file)
+        activate p
+        return $valid
+
+    alt $valid
+        [<--w: $fail()
+    end 
+    
+    w -> anim: Animációs fájl mentése $eol()($user_id, $caff_file)
+        activate anim
+
+        ref over anim: $is_entitled_ref
+        
+        anim -> anim: Mentés $eol()($caff_file)
+            activate anim
+            deactivate anim
+
+        return
+    
+    return $success()
+@enduml

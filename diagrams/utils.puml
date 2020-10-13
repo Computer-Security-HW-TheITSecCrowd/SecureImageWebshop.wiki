@@ -1,0 +1,29 @@
+@startuml Utils
+hide empty description
+
+!function $eol() !return "\n"
+!function $var($a) !return "<i>" + $a + "</i>"
+
+!$user_id = $var("felhasználói azonosító")
+!$anim_id = $var("animáció azonosító")
+!$logged_note = "Minden tevékenység naplózva"
+
+!$is_logged_in_ref = "Be van-e jelentkezve"
+!$is_entitled_ref = "Jogosult-e"
+
+!function $fail() !return "Sikertelen művelet"
+!function $fail($reason) !return "Sikertelen művelet:" + $eol() + $reason
+
+!function $success() !return "Sikeres művelet"
+!function $success($return_var) !return "Sikeres művelet \n(" + $var($return_var) + ")"
+
+!procedure $apply_common_settings()
+    autoactivate off
+    hide footbox
+!endprocedure
+
+!procedure $mainframe($title)
+    mainframe <b>sd</b> $title
+!endprocedure
+
+@enduml

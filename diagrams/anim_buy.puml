@@ -1,0 +1,30 @@
+@startuml Buy animation
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe("Animáció vásárlás")
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+
+note over w, anim: $logged_note
+
+[->w: Animáció vásárlás $eol()($user_id, $eol()$anim_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> anim: Változás mentése
+        activate anim
+
+        ref over anim: $is_entitled_ref
+
+        anim -> anim: Mentés
+            activate anim
+            deactivate anim       
+    
+        return
+        
+    return $success()
+@enduml
