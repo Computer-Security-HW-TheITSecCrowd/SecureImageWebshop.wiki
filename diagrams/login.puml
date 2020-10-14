@@ -8,6 +8,8 @@ $mainframe("Bejelentjezés")
 participant "auth:\nAuthentikációs komponens" as auth
 participant "f:\nFelhasználói adatkezelő" as f
 
+note over auth, f: $logged_note
+
 !$username = "felhasználónév"
 !$password = "jelszó"
 !$correct= $var("helyes-e")
@@ -31,6 +33,8 @@ participant "f:\nFelhasználói adatkezelő" as f
     end
 
     auth -> auth: Felhasználó bejelentkeztetése
+        activate auth
+        deactivate auth
 
     return $success()
 
