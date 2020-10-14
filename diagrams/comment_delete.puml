@@ -1,0 +1,33 @@
+@startuml Disable animation
+!include utils.puml
+
+$apply_common_settings()
+
+!$comment_id = $var("megjegyzés azonosító")
+!$delete_comment = "Megjegyzés törlése"
+
+$mainframe($delete_comment)
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+
+note over w, anim: $logged_note
+
+[->w: $delete_comment \n($comment_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> anim
+        activate anim
+
+        ref over anim: $is_entitled_ref
+        
+        anim -> anim: $delete_comment
+            activate anim
+            deactivate anim
+
+        return $success()
+
+return $success()
+@enduml

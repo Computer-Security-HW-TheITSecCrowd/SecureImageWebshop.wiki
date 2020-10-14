@@ -10,7 +10,7 @@ participant "auth:\nAuthentikációs komponens" as auth
 
 !$logged_in = $var("bejelentkezett-e")
 
-[->w: Fájl feltöltés $eol()(felhasználó, fájl)
+[->w: Felhasználói művelet
 activate w
     w -> auth: Be van jelentkezve $eol()($user_id)?
         activate auth

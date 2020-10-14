@@ -19,7 +19,7 @@ note over w, k: $logged_note
     w -> k: 
         activate k
 
-        ref over anim: $is_entitled_ref
+        ref over k: $is_entitled_ref
 
         k -> k: Megvásárolta-e $eol()($user_id, $eol()$file_id)
             activate k

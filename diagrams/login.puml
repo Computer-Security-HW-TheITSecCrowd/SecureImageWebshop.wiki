@@ -1,0 +1,37 @@
+@startuml Login
+
+!include utils.puml
+$apply_common_settings()
+
+$mainframe("Bejelentjezés")
+
+participant "auth:\nAuthentikációs komponens" as auth
+participant "f:\nFelhasználói adatkezelő" as f
+
+!$username = "felhasználónév"
+!$password = "jelszó"
+!$correct= $var("helyes-e")
+!$valid= $var("érvényes-e")
+
+[-> auth: Bejelentkezés\n($username, $password)
+    activate auth
+
+    auth -> auth: Felhasználó adatainak\nvalidálása ($username, $password)
+        activate auth
+
+        auth -> f: Helyes-e a felhasználónév + jelszó páros?\n($username, $password)
+        activate f
+
+        return $correct
+
+    return $valid
+
+    alt $valid == NEM
+        auth -->[: Kérés elutasítva
+    end
+
+    auth -> auth: Felhasználó bejelentkeztetése
+
+    return $success()
+
+@enduml

@@ -11,7 +11,7 @@ participant "f:\nFelhasználó adatkezelő" as f
 note over auth, f: $logged_note
 
 !$pass = $var("jelszó")
-!$valid= $var("érvénye-e")
+!$valid= $var("érvényes-e")
 
 [-> auth: Regisztráció\n($user_id, $pass)
     activate auth
