@@ -82,6 +82,7 @@ Bejelentkezés után, annak megfelelően, hogy a felhasználó vásárló vagy a
 Végezetül a funkcionális követelmények alapján elkészítettük a use case diagramokat:
 
 ![Vásárló use case diagram](images/customer_use_case.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ábra 1: Adminisztrátorhoz tartozó use case-ek
 
 ---
 
@@ -139,7 +140,7 @@ A funkcionális és biztonsági követelmények tisztázása után pontosítottu
 
 - Fizikai assetek (szervergép),
 - Emberi assetek (vásárlók és adminisztrátorok),
-- Logikai assetek (hitelesítési adatok és minden feltöltött adat, mely a képeket és a megjegyzéseket foglalja magában)
+- Logikai assetek (hitelesítési adatok és minden feltöltött adat, mely az animációkat és a megjegyzéseket foglalja magában)
 
 Miután megvizsgáltuk a use case-eket, megállapítottuk a rendszer megvalósításához szükséges asseteket. Az emberi asset az egyes use case-ekben megjelenő felhasználót jelenti, azaz a vásárlót, vagy az adminisztrátort.
 
@@ -151,9 +152,9 @@ Végül a logikai assetek meghatározásához megterveztük a use case-ek megval
 
 A rendszer funkcióit csak regisztráció és bejelentkezés után tudják elérni a felhasználók, ennek érdekében egy autentikációs komponens kerül megvalósításra. Ez a komponens a felhasználói adatokat elkéri a felhasználói adatbázisból, vagy éppen új adatokat ír az adatbázisba.
 
-A képek és animációk feldolgozását egy különálló natív komponens végzi el, melyet a felhasználóknak el kell érniük.
+A az animált feldolgozását egy különálló natív komponens végzi el, melyet a felhasználóknak el kell érniük.
 
-A rendszer által biztosított funkciókat, amelyek a képekhez és megjegyzésekhez köthetőek (nyers animáció kérése/feltöltése, animáció vásárlása/letiltása, megjegyzés hozzáfűzése/törlése), az animáció kezelő komponens valósítja meg. Ennek a komponensnek interakcióba kell kerülnie az adatbázissal, ahol az animációk és azok metaadatai tárolódnak. Az előbb említett tevékenységek mindegyike szerepkörhöz kötött, ezért a rendszerben megvalósítunk egy hozzáférési komponenst, amely az adott tevékenységet engedélyezi, vagy éppen megtiltja azt.
+A rendszer által biztosított funkciókat, amelyek az animációkhoz és megjegyzésekhez köthetőek (nyers animáció kérése/feltöltése, animáció vásárlása/letiltása, megjegyzés hozzáfűzése/törlése), az animáció kezelő komponens valósítja meg. Ennek a komponensnek interakcióba kell kerülnie az adatbázissal, ahol az animációk és azok metaadatai tárolódnak. Az előbb említett tevékenységek mindegyike szerepkörhöz kötött, ezért a rendszerben megvalósítunk egy hozzáférési komponenst, amely az adott tevékenységet engedélyezi, vagy éppen megtiltja azt.
 
 **Támadó modell kidolgozása**
 
@@ -161,16 +162,16 @@ Az assetek megállapítása után megfontoltuk, hogy milyen gyengeségeik lehetn
 
 - Egy be nem jelentkezett személy megpróbálja elérni a rendszer funkcióit
 - Egy vásárló megpróbál
-  - Letölteni egy általa nem megvásárolt képet
-  - Letiltani egy képet
+  - Letölteni egy általa nem megvásárolt animációt
+  - Letiltani egy animációt
   - Törölni egy megjegyzést
-  - Megnézni egy másik vásárló által megvásárolt képeket
-  - Megvenni egy másik vásárló nevében egy képet
-  - Feltölteni egy másik vásárló nevében egy képet
+  - Megnézni egy másik vásárló által megvásárolt animációkat
+  - Megvenni egy másik vásárló nevében egy animációt
+  - Feltölteni egy másik vásárló nevében egy animációt
 - Egy adminisztrátor megpróbál
-  - Letölteni vagy feltölteni egy képet
+  - Letölteni vagy feltölteni egy animációt
   - Új megjegyzést hozzáfűzni
-  - Megnézni egy vásárló által megvásárolt képet
+  - Megnézni egy vásárló által megvásárolt animációt
 
 Végül meg kellett fontolnunk azt is, hogy a hamisítás ellen milyen módon készítjük fel a rendszert. Ez jelentheti azt, hogy egy általunk nem kívánt személy a hálózati csomagokban utazó kéréseket és válaszokat módosíthatja, ennek elkerülésére a titkosított HTTP protokollt (HTTPS) alkalmazzuk.
 
@@ -202,7 +203,7 @@ A rendszerünk számos komponensből áll, amelyeket az 5. ábra szemléltet egy
 - Animáció keresése: Ezen az interfészen keresztül tudnak a felhasználók animációkra rákeresni.
 - Animáció letiltása: Ezen az interfészen keresztül tudják az adminisztrátorok letiltani az egyes animációkat.
 - Animáció megvétele: Ezen az interfészen keresztül tudnak a felhasználók animációkat megvásárolni, és ezzel a saját gyűjteményükhöz adni azokat.
-- Megjegyzés hozzáfűzése: Ezen az interfészen keresztül tudnak a felhasználók a képekhez új megjegyzést írni.
+- Megjegyzés hozzáfűzése: Ezen az interfészen keresztül tudnak a felhasználók a animációkhoz új megjegyzést írni.
 - Megjegyzés törlése: Ezen az interfészen keresztül tud az adminisztrátor megjegyzést törölni.
 
 A felhasználókhoz és az autentikációhoz tartozó adatokat a felhasználói adatbázisban fogjuk tárolni. Ezen adatok kezeléséhez a “Felhasználói Adatkezelő” nevű logikai komponenst fogja használni a rendszer. Hasonló módon, az animációkat az “Animáció Adatbázisban” tároljuk, illetve az “Animáció Kezelő” nevű logikai komponensen keresztül érjük el. Az “Animáció Kezelő” komponensnek az általa megvalósított műveletek elvégzéséhez szüksége van különféle felhasználói adatokra, mint például a felhasználói azonosítók, illetve, hogy az adott műveletet végrehajtó felhasználó milyen szerepkörbe tartozik. Ezen információk megszerzéséhez dedikált interfészt hoztunk létre az “Animáció Kezelő” és a “Felhasználói adatkezelő” komponensek közé. A két adatkezelő komponens külön gondoskodik az általuk végrehajtott tevékenységek naplóba mentéséről.
