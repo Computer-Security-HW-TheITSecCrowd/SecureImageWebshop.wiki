@@ -1,4 +1,4 @@
-@startuml Look at animation
+@startuml anim_look
 !include utils.puml
 
 $apply_common_settings()

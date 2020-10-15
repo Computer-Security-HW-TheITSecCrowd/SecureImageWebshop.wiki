@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="594px" preserveAspectRatio="none" style="width:805px;height:594px;" version="1.1" viewBox="0 0 805 594" width="805px" zoomAndPan="magnify"><defs><filter height="300%" id="fp397mtadqcjo" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="577.1016" style="stroke: #000000; stroke-width: 1.0;" width="793" x="0" y="5"/><path d="M176,5 L176,15.6094 L166,25.6094 L0,25.6094 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="3" y="20.5332">sd</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="145" x="24" y="20.5332">Animáció megtekintése</text><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="377.2188" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="164" y="175.8828"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="268.8125" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="321" y="237.5859"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="326" y="323.6406"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="87.0547" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="516" y="388.9922"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="169" x2="169" y1="86.8281" y2="571.1016"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="325.5" x2="325.5" y1="86.8281" y2="571.1016"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="521" x2="521" y1="86.8281" y2="571.1016"/><rect fill="#FEFECE" filter="url(#fp397mtadqcjo)" height="31.6094" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="114" y="50.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="92" x="121" y="71.752">w: Webszerver</text><rect fill="#FEFECE" filter="url(#fp397mtadqcjo)" height="49.2188" style="stroke: #A80036; stroke-width: 1.5;" width="111" x="268.5" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="34" x="305" y="54.1426">anim:</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="97" x="275.5" y="71.752">Animációkezelő</text><rect fill="#FEFECE" filter="url(#fp397mtadqcjo)" height="31.6094" style="stroke: #A80036; stroke-width: 1.5;" width="72" x="483" y="50.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="58" x="490" y="71.752">p: Parser</text><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="377.2188" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="164" y="175.8828"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="268.8125" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="321" y="237.5859"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="326" y="323.6406"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="87.0547" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="516" y="388.9922"/><path d="M125,101.8281 L125,127.8281 L565,127.8281 L565,111.8281 L555,101.8281 L125,101.8281 " fill="#FBFB77" filter="url(#fp397mtadqcjo)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M555,101.8281 L555,111.8281 L565,111.8281 L555,101.8281 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="252.5" y="120.3232">Minden tevékenység naplózva</text><polygon fill="#A80036" points="152,171.8828,162,175.8828,152,179.8828,156,175.8828" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="5" x2="158" y1="175.8828" y2="175.8828"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="136" x="12" y="154.6748">Animáció megtekintése</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="12" y="171.0264">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="112" x="16" y="171.0264">animáció azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="128" y="171.0264">)</text><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="42.7031" style="stroke: #000000; stroke-width: 2.0;" width="126" x="111" y="183.8828"/><polygon fill="#EEEEEE" points="111,183.8828,173,183.8828,173,191.8828,163,201.8828,111,201.8828,111,183.8828" style="stroke: #000000; stroke-width: 2.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="124" y="199.3779">ref</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="117" y="219.3779">Be van-e jelentkezve</text><polygon fill="#A80036" points="309,233.5859,319,237.5859,309,241.5859,313,237.5859" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="174" x2="315" y1="237.5859" y2="237.5859"/><rect fill="#FFFFFF" filter="url(#fp397mtadqcjo)" height="42.7031" style="stroke: #000000; stroke-width: 2.0;" width="117" x="265.5" y="245.5859"/><polygon fill="#EEEEEE" points="265.5,245.5859,327.5,245.5859,327.5,253.5859,317.5,263.5859,265.5,263.5859,265.5,245.5859" style="stroke: #000000; stroke-width: 2.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="278.5" y="261.0811">ref</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="59" x="296.5" y="281.0811">Jogosult-e</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="336" x2="378" y1="315.6406" y2="315.6406"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="378" x2="378" y1="315.6406" y2="328.6406"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="337" x2="378" y1="328.6406" y2="328.6406"/><polygon fill="#A80036" points="347,324.6406,337,328.6406,347,332.6406,343,328.6406" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="164" x="343" y="310.7842">Nyers animáció lekérdezése</text><polygon fill="#A80036" points="504,384.9922,514,388.9922,504,392.9922,508,388.9922" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="331" x2="510" y1="388.9922" y2="388.9922"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="166" x="338" y="384.1357">Nyers animáció feldolgozása</text><path d="M531,401.9922 L531,443.9922 L786,443.9922 L786,411.9922 L776,401.9922 L531,401.9922 " fill="#FBFB77" filter="url(#fp397mtadqcjo)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M776,401.9922 L776,411.9922 L786,411.9922 L776,401.9922 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="208" x="537" y="420.4873">Feldolgozási hiba nem fordulhat elő,</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="234" x="537" y="436.8389">mert a feltöltéskor a validálás megtörtént</text><polygon fill="#A80036" points="342,472.0469,332,476.0469,342,480.0469,338,476.0469" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="336" x2="520" y1="476.0469" y2="476.0469"/><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="123" x="348" y="471.1904">feldolgozott animáció</text><polygon fill="#A80036" points="185,502.3984,175,506.3984,185,510.3984,181,506.3984" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="179" x2="325" y1="506.3984" y2="506.3984"/><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="123" x="191" y="501.542">feldolgozott animáció</text><polygon fill="#A80036" points="16,549.1016,6,553.1016,16,557.1016,12,553.1016" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="168" y1="553.1016" y2="553.1016"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="22" y="531.8936">Sikeres művelet</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="22" y="548.2451">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="123" x="26" y="548.2451">feldolgozott animáció</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="149" y="548.2451">)</text><!--MD5=[13106fd5bed0c354da3c206ece236bc9]
+@startuml anim_look
+!include utils.puml
+
+$apply_common_settings()
+
+!$anim_id = $var("animáció azonosító")
+!$processed_anim = "feldolgozott animáció"
+
+$mainframe("Animáció megtekintése")
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+participant "p: Parser" as p
+
+note over w, p: $logged_note
+
+[->w: Animáció megtekintése \n($anim_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> anim
+        activate anim
+
+        ref over anim: $is_entitled_ref
+        
+        anim -> anim: Nyers animáció lekérdezése
+            activate anim
+            deactivate anim
+
+        anim -> p: Nyers animáció feldolgozása
+            activate p
+            note right of p: Feldolgozási hiba nem fordulhat elő, \nmert a feltöltéskor a validálás megtörtént
+            return $var($processed_anim)
+
+        return $var($processed_anim)
+
+return $success($processed_anim)
+@enduml
+
+@startuml anim_look
+hide empty description
+
+
+
+
+
+
+
+
+
+    autoactivate off
+    hide footbox
+
+
+    mainframe <b>sd</b> Animáció megtekintése
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+participant "p: Parser" as p
+
+note over w, p: Minden tevékenység naplózva
+
+[->w: Animáció megtekintése \n(<i>animáció azonosító</i>)
+    activate w
+
+    ref over w: Be van-e jelentkezve
+
+    w -> anim
+        activate anim
+
+        ref over anim: Jogosult-e
+        
+        anim -> anim: Nyers animáció lekérdezése
+            activate anim
+            deactivate anim
+
+        anim -> p: Nyers animáció feldolgozása
+            activate p
+            note right of p: Feldolgozási hiba nem fordulhat elő, \nmert a feltöltéskor a validálás megtörtént
+            return <i>feldolgozott animáció</i>
+
+        return <i>feldolgozott animáció</i>
+
+return Sikeres művelet \n(<i>feldolgozott animáció</i>)
+@enduml
+
+PlantUML version 1.2020.19(Mon Oct 12 17:10:01 CEST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: en
+Country: US
+--></g></svg>

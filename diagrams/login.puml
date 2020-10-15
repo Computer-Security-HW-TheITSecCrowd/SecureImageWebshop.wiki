@@ -1,4 +1,4 @@
-@startuml Login
+@startuml login
 
 !include utils.puml
 $apply_common_settings()

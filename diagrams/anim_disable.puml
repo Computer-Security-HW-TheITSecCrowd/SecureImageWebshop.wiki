@@ -1,4 +1,4 @@
-@startuml Delete comment
+@startuml anim_disable
 !include utils.puml
 
 $apply_common_settings()

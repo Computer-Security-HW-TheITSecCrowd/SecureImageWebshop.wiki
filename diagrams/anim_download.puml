@@ -1,4 +1,4 @@
-@startuml Download animation
+@startuml anim_download
 !include utils.puml
 
 $apply_common_settings()

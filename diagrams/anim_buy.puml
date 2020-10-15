@@ -1,4 +1,4 @@
-@startuml Buy animation
+@startuml anim_buy
 !include utils.puml
 
 $apply_common_settings()

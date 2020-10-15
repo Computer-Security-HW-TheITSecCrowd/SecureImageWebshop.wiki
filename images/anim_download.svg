@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="601px" preserveAspectRatio="none" style="width:531px;height:601px;" version="1.1" viewBox="0 0 531 601" width="531px" zoomAndPan="magnify"><defs><filter height="300%" id="fwzazge54cmd3" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="584.1953" style="stroke: #000000; stroke-width: 1.0;" width="519" x="0" y="5"/><path d="M145,5 L145,15.6094 L135,25.6094 L0,25.6094 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="3" y="20.5332">sd</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="114" x="24" y="20.5332">Animáció letöltése</text><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="385.5703" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="172" y="174.625"/><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="277.1641" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="349" y="236.3281"/><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="354" y="355.0859"/><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="79.0547" style="stroke: #000000; stroke-width: 2.0;" width="405" x="8" y="405.0859"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="177" x2="177" y1="69.2188" y2="578.1953"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="354" x2="354" y1="69.2188" y2="578.1953"/><rect fill="#FEFECE" filter="url(#fwzazge54cmd3)" height="31.6094" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="122" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="92" x="129" y="54.1426">w: Webszerver</text><rect fill="#FEFECE" filter="url(#fwzazge54cmd3)" height="31.6094" style="stroke: #A80036; stroke-width: 1.5;" width="94" x="305" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="80" x="312" y="54.1426">k: Képkezelő</text><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="385.5703" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="172" y="174.625"/><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="277.1641" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="349" y="236.3281"/><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="354" y="355.0859"/><path d="M127,84.2188 L127,110.2188 L403,110.2188 L403,94.2188 L393,84.2188 L127,84.2188 " fill="#FBFB77" filter="url(#fwzazge54cmd3)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M393,84.2188 L393,94.2188 L403,94.2188 L393,84.2188 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="172.5" y="102.7139">Minden tevékenység naplózva</text><polygon fill="#A80036" points="160,170.625,170,174.625,160,178.625,164,174.625" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="5" x2="166" y1="174.625" y2="174.625"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="74" x="12" y="137.0654">Fájl letöltése</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="12" y="153.417">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="129" x="16" y="153.417">felhasználói azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="145" y="153.417">,</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="77" x="12" y="169.7686">fájl azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="89" y="169.7686">)</text><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="42.7031" style="stroke: #000000; stroke-width: 2.0;" width="126" x="119" y="182.625"/><polygon fill="#EEEEEE" points="119,182.625,181,182.625,181,190.625,171,200.625,119,200.625,119,182.625" style="stroke: #000000; stroke-width: 2.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="132" y="198.1201">ref</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="125" y="218.1201">Be van-e jelentkezve</text><polygon fill="#A80036" points="337,232.3281,347,236.3281,337,240.3281,341,236.3281" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="182" x2="343" y1="236.3281" y2="236.3281"/><rect fill="#FFFFFF" filter="url(#fwzazge54cmd3)" height="42.7031" style="stroke: #000000; stroke-width: 2.0;" width="100" x="302" y="244.3281"/><polygon fill="#EEEEEE" points="302,244.3281,364,244.3281,364,252.3281,354,262.3281,302,262.3281,302,244.3281" style="stroke: #000000; stroke-width: 2.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="315" y="259.8232">ref</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="59" x="324.5" y="279.8232">Jogosult-e</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="364" x2="406" y1="347.0859" y2="347.0859"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="406" x2="406" y1="347.0859" y2="360.0859"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="365" x2="406" y1="360.0859" y2="360.0859"/><polygon fill="#A80036" points="375,356.0859,365,360.0859,375,364.0859,371,360.0859" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="87" x="371" y="309.5264">Megvásárolta-e</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="371" y="325.8779">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="129" x="375" y="325.8779">felhasználói azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="504" y="325.8779">,</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="77" x="371" y="342.2295">fájl azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="448" y="342.2295">)</text><path d="M8,405.0859 L69,405.0859 L69,413.0859 L59,423.0859 L8,423.0859 L8,405.0859 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="79.0547" style="stroke: #000000; stroke-width: 2.0;" width="405" x="8" y="405.0859"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="16" x="23" y="419.5811">alt</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="31" x="84" y="418.5049">[hiba]</text><polygon fill="#A80036" points="193,441.7891,183,445.7891,193,449.7891,189,445.7891" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="187" x2="348" y1="445.7891" y2="445.7891"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="143" x="199" y="440.9326">A lekérdezés meghiúsult</text><polygon fill="#A80036" points="16,472.1406,6,476.1406,16,480.1406,12,476.1406" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="171" y1="476.1406" y2="476.1406"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="125" x="22" y="471.2842">Sikertelen lekérdezés</text><polygon fill="#A80036" points="193,509.4922,183,513.4922,193,517.4922,189,513.4922" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="187" x2="353" y1="513.4922" y2="513.4922"/><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="57" x="199" y="508.6357">nyers kép</text><polygon fill="#A80036" points="16,556.1953,6,560.1953,16,564.1953,12,560.1953" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="176" y1="560.1953" y2="560.1953"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="22" y="538.9873">Sikeres művelet</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="22" y="555.3389">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="93" x="26" y="555.3389">feldolgozott kép</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="119" y="555.3389">)</text><!--MD5=[2c370ea3abdc9e5bdc3dde249f11bbe3]
+@startuml anim_download
+!include utils.puml
+
+$apply_common_settings()
+
+!$user_id = $var("felhasználói azonosító")
+!$file_id = $var("fájl azonosító")
+
+$mainframe("Animáció letöltése")
+
+participant "w: Webszerver" as w
+participant "k: Képkezelő" as k
+
+note over w, k: $logged_note
+
+[->w: Fájl letöltése $eol()($user_id, $eol()$file_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> k: 
+        activate k
+
+        ref over k: $is_entitled_ref
+
+        k -> k: Megvásárolta-e $eol()($user_id, $eol()$file_id)
+            activate k
+            deactivate k
+
+        alt hiba 
+            w <- - k: A lekérdezés meghiúsult
+            [<- -w: Sikertelen lekérdezés
+        end
+
+        return $var("nyers kép")
+
+    return $success("feldolgozott kép")
+@enduml
+
+@startuml anim_download
+hide empty description
+
+
+
+
+
+
+
+
+
+    autoactivate off
+    hide footbox
+
+
+    mainframe <b>sd</b> Animáció letöltése
+
+participant "w: Webszerver" as w
+participant "k: Képkezelő" as k
+
+note over w, k: Minden tevékenység naplózva
+
+[->w: Fájl letöltése \n(<i>felhasználói azonosító</i>, \n<i>fájl azonosító</i>)
+    activate w
+
+    ref over w: Be van-e jelentkezve
+
+    w -> k: 
+        activate k
+
+        ref over k: Jogosult-e
+
+        k -> k: Megvásárolta-e \n(<i>felhasználói azonosító</i>, \n<i>fájl azonosító</i>)
+            activate k
+            deactivate k
+
+        alt hiba 
+            w <- - k: A lekérdezés meghiúsult
+            [<- -w: Sikertelen lekérdezés
+        end
+
+        return <i>nyers kép</i>
+
+    return Sikeres művelet \n(<i>feldolgozott kép</i>)
+@enduml
+
+PlantUML version 1.2020.19(Mon Oct 12 17:10:01 CEST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: en
+Country: US
+--></g></svg>

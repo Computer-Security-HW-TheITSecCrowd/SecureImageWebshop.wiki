@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="781px" preserveAspectRatio="none" style="width:584px;height:781px;" version="1.1" viewBox="0 0 584 781" width="584px" zoomAndPan="magnify"><defs><filter height="300%" id="fn763hl0m6aw7" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="764.4531" style="stroke: #000000; stroke-width: 1.0;" width="572" x="0" y="5"/><path d="M108,5 L108,15.6094 L98,25.6094 L0,25.6094 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="3" y="20.5332">sd</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="77" x="24" y="20.5332">Regisztráció</text><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="564.5703" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="210" y="175.8828"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="191.7578" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="215" y="214.2344"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="220" y="334.6406"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="196.0547" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="215" y="514.0469"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="220" y="557.3984"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="30.3516" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="474" y="265.9375"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="87.3516" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="474" y="622.75"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="479" y="661.1016"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="48.7031" style="stroke: #000000; stroke-width: 2.0;" width="310.5" x="8" y="427.9922"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="214.5" x2="214.5" y1="86.8281" y2="758.4531"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="479" x2="479" y1="86.8281" y2="758.4531"/><rect fill="#FEFECE" filter="url(#fn763hl0m6aw7)" height="49.2188" style="stroke: #A80036; stroke-width: 1.5;" width="183" x="121.5" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="32" x="197" y="54.1426">auth:</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="169" x="128.5" y="71.752">Authentikációs komponens</text><rect fill="#FEFECE" filter="url(#fn763hl0m6aw7)" height="49.2188" style="stroke: #A80036; stroke-width: 1.5;" width="162" x="396" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="8" x="473" y="54.1426">f:</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="148" x="403" y="71.752">Felhasználó adatkezelő</text><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="564.5703" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="210" y="175.8828"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="191.7578" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="215" y="214.2344"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="220" y="334.6406"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="196.0547" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="215" y="514.0469"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="220" y="557.3984"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="30.3516" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="474" y="265.9375"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="87.3516" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="474" y="622.75"/><rect fill="#FFFFFF" filter="url(#fn763hl0m6aw7)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="479" y="661.1016"/><path d="M129,101.8281 L129,127.8281 L564,127.8281 L564,111.8281 L554,101.8281 L129,101.8281 " fill="#FBFB77" filter="url(#fn763hl0m6aw7)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M554,101.8281 L554,111.8281 L564,111.8281 L554,101.8281 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="254.25" y="120.3232">Minden tevékenység naplózva</text><polygon fill="#A80036" points="198,171.8828,208,175.8828,198,179.8828,202,175.8828" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="5" x2="204" y1="175.8828" y2="175.8828"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="12" y="154.6748">Regisztráció</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="12" y="171.0264">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="129" x="16" y="171.0264">felhasználói azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="145" y="171.0264">,</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="34" x="153" y="171.0264">jelszó</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="187" y="171.0264">)</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="220" x2="267" y1="201.2344" y2="201.2344"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="267" x2="267" y1="201.2344" y2="214.2344"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="226" x2="267" y1="214.2344" y2="214.2344"/><polygon fill="#A80036" points="236,210.2344,226,214.2344,236,218.2344,232,214.2344" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="197" x="232" y="196.3779">Adatok validálása (felhasználónév,</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="34" x="433" y="196.3779">jelszó</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="467" y="196.3779">)</text><polygon fill="#A80036" points="462,261.9375,472,265.9375,462,269.9375,466,265.9375" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="225" x2="468" y1="265.9375" y2="265.9375"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="64" x="232" y="244.7295">Létezik-e a</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="96" x="232" y="261.0811">felhasználó név (</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="129" x="328" y="261.0811">felhasználói azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="457" y="261.0811">)</text><polygon fill="#A80036" points="236,292.2891,226,296.2891,236,300.2891,232,296.2891" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="230" x2="478" y1="296.2891" y2="296.2891"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="49" x="242" y="291.4326">létezik-e</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="230" x2="272" y1="326.6406" y2="326.6406"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="272" x2="272" y1="326.6406" y2="339.6406"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="231" x2="272" y1="339.6406" y2="339.6406"/><polygon fill="#A80036" points="241,335.6406,231,339.6406,241,343.6406,237,339.6406" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="190" x="237" y="321.7842">Megfelel-e a jelszó a policy-nak (</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="34" x="427" y="321.7842">jelszó</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="11" x="461" y="321.7842">)?</text><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="225" x2="267" y1="404.9922" y2="404.9922"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="267" x2="267" y1="404.9922" y2="417.9922"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="220" x2="267" y1="417.9922" y2="417.9922"/><polygon fill="#A80036" points="230,413.9922,220,417.9922,230,421.9922,226,417.9922" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="62" x="232" y="400.1357">érvényes-e</text><path d="M8,427.9922 L69,427.9922 L69,435.9922 L59,445.9922 L8,445.9922 L8,427.9922 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="48.7031" style="stroke: #000000; stroke-width: 2.0;" width="310.5" x="8" y="427.9922"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="16" x="23" y="442.4873">alt</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="4" x="84" y="441.4111">[</text><text fill="#000000" font-family="sans-serif" font-size="11" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="57" x="88" y="441.4111">érvényes-e</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="42" x="148" y="441.4111">== NEM]</text><polygon fill="#A80036" points="16,464.6953,6,468.6953,16,472.6953,12,468.6953" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="209" y1="468.6953" y2="468.6953"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="22" y="463.8389">Kérés elutasítva</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="220" x2="267" y1="501.0469" y2="501.0469"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="267" x2="267" y1="501.0469" y2="514.0469"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="226" x2="267" y1="514.0469" y2="514.0469"/><polygon fill="#A80036" points="236,510.0469,226,514.0469,236,518.0469,232,514.0469" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="158" x="232" y="496.1904">Regisztráció megvalósítása</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="230" x2="272" y1="549.3984" y2="549.3984"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="272" x2="272" y1="549.3984" y2="562.3984"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="231" x2="272" y1="562.3984" y2="562.3984"/><polygon fill="#A80036" points="241,558.3984,231,562.3984,241,566.3984,237,562.3984" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="201" x="237" y="544.542">Biztonságos tárolás megvalósítása</text><polygon fill="#A80036" points="462,618.75,472,622.75,462,626.75,466,622.75" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="225" x2="468" y1="622.75" y2="622.75"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="232" y="617.8936">Adatok mentése</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="489" x2="531" y1="653.1016" y2="653.1016"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="531" x2="531" y1="653.1016" y2="666.1016"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="490" x2="531" y1="666.1016" y2="666.1016"/><polygon fill="#A80036" points="500,662.1016,490,666.1016,500,670.1016,496,666.1016" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="43" x="496" y="648.2451">Mentés</text><polygon fill="#A80036" points="231,706.1016,221,710.1016,231,714.1016,227,710.1016" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="225" x2="478" y1="710.1016" y2="710.1016"/><polygon fill="#A80036" points="16,736.4531,6,740.4531,16,744.4531,12,740.4531" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="214" y1="740.4531" y2="740.4531"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="22" y="735.5967">Sikeres művelet</text><!--MD5=[84eae04132a58cc4f5991af69cb336dd]
+@startuml registration
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe("Regisztráció")
+
+participant "auth:\nAuthentikációs komponens" as auth
+participant "f:\nFelhasználó adatkezelő" as f
+
+note over auth, f: $logged_note
+
+!$pass = $var("jelszó")
+!$valid= $var("érvényes-e")
+
+[-> auth: Regisztráció\n($user_id, $pass)
+    activate auth
+
+    auth -> auth: Adatok validálása (felhasználónév, $pass)
+        activate auth
+
+        auth -> f: Létezik-e a\nfelhasználó név ($user_id)
+            activate f
+            return létezik-e
+
+        auth -> auth: Megfelel-e a jelszó a policy-nak ($pass)?
+            activate auth
+            deactivate auth
+
+        return $valid
+
+    alt $valid == NEM
+        auth- ->[: Kérés elutasítva
+    end
+
+    auth -> auth: Regisztráció megvalósítása
+        activate auth
+
+        auth -> auth: Biztonságos tárolás megvalósítása
+            activate auth
+            deactivate auth
+
+        auth -> f: Adatok mentése
+            activate f
+                f -> f: Mentés
+                activate f
+                deactivate f
+            return
+        deactivate auth
+
+    return $success()
+@enduml
+
+@startuml registration
+hide empty description
+
+
+
+
+
+
+
+
+
+    autoactivate off
+    hide footbox
+
+    mainframe <b>sd</b> Regisztráció
+
+participant "auth:\nAuthentikációs komponens" as auth
+participant "f:\nFelhasználó adatkezelő" as f
+
+note over auth, f: Minden tevékenység naplózva
+
+
+[-> auth: Regisztráció\n(<i>felhasználói azonosító</i>, <i>jelszó</i>)
+    activate auth
+
+    auth -> auth: Adatok validálása (felhasználónév, <i>jelszó</i>)
+        activate auth
+
+        auth -> f: Létezik-e a\nfelhasználó név (<i>felhasználói azonosító</i>)
+            activate f
+            return létezik-e
+
+        auth -> auth: Megfelel-e a jelszó a policy-nak (<i>jelszó</i>)?
+            activate auth
+            deactivate auth
+
+        return <i>érvényes-e</i>
+
+    alt <i>érvényes-e</i> == NEM
+        auth- ->[: Kérés elutasítva
+    end
+
+    auth -> auth: Regisztráció megvalósítása
+        activate auth
+
+        auth -> auth: Biztonságos tárolás megvalósítása
+            activate auth
+            deactivate auth
+
+        auth -> f: Adatok mentése
+            activate f
+                f -> f: Mentés
+                activate f
+                deactivate f
+            return
+        deactivate auth
+
+    return Sikeres művelet
+@enduml
+
+PlantUML version 1.2020.19(Mon Oct 12 17:10:01 CEST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: en
+Country: US
+--></g></svg>

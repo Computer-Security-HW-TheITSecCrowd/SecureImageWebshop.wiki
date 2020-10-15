@@ -1,4 +1,4 @@
-@startuml Registration
+@startuml registration
 !include utils.puml
 
 $apply_common_settings()

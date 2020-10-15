@@ -1,4 +1,4 @@
-@startuml Is entitled to sth?
+@startuml entitled
 !include utils.puml
 
 $apply_common_settings()

@@ -1,4 +1,4 @@
-@startuml Is customer logged in?
+@startuml logged_in
 !include utils.puml
 
 $apply_common_settings()
@@ -7,6 +7,8 @@ $mainframe($is_logged_in_ref)
 
 participant "w: Webszerver" as w
 participant "auth:\nAuthentikációs komponens" as auth
+
+note over w, auth: $logged_note
 
 !$logged_in = $var("bejelentkezett-e")
 

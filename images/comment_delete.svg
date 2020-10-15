@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="460px" preserveAspectRatio="none" style="width:441px;height:460px;" version="1.1" viewBox="0 0 441 460" width="441px" zoomAndPan="magnify"><defs><filter height="300%" id="f1fszligg04o01" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="443.3438" style="stroke: #000000; stroke-width: 1.0;" width="429" x="0" y="5"/><path d="M152,5 L152,15.6094 L142,25.6094 L0,25.6094 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="3" y="20.5332">sd</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="121" x="24" y="20.5332">Megjegyzés törlése</text><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="243.4609" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="161" y="175.8828"/><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="151.4063" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="287" y="237.5859"/><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="292" y="323.6406"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="166" x2="166" y1="86.8281" y2="437.3438"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="291.5" x2="291.5" y1="86.8281" y2="437.3438"/><rect fill="#FEFECE" filter="url(#f1fszligg04o01)" height="31.6094" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="111" y="50.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="92" x="118" y="71.752">w: Webszerver</text><rect fill="#FEFECE" filter="url(#f1fszligg04o01)" height="49.2188" style="stroke: #A80036; stroke-width: 1.5;" width="111" x="234.5" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="34" x="271" y="54.1426">anim:</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="97" x="241.5" y="71.752">Animációkezelő</text><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="243.4609" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="161" y="175.8828"/><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="151.4063" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="287" y="237.5859"/><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="28" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="292" y="323.6406"/><path d="M112,101.8281 L112,127.8281 L345,127.8281 L345,111.8281 L335,101.8281 L112,101.8281 " fill="#FBFB77" filter="url(#f1fszligg04o01)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M335,101.8281 L335,111.8281 L345,111.8281 L335,101.8281 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="136.25" y="120.3232">Minden tevékenység naplózva</text><polygon fill="#A80036" points="149,171.8828,159,175.8828,149,179.8828,153,175.8828" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="5" x2="155" y1="175.8828" y2="175.8828"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="113" x="12" y="154.6748">Megjegyzés törlése</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="12" y="171.0264">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="129" x="16" y="171.0264">megjegyzés azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="145" y="171.0264">)</text><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="42.7031" style="stroke: #000000; stroke-width: 2.0;" width="126" x="108" y="183.8828"/><polygon fill="#EEEEEE" points="108,183.8828,170,183.8828,170,191.8828,160,201.8828,108,201.8828,108,183.8828" style="stroke: #000000; stroke-width: 2.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="121" y="199.3779">ref</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="114" y="219.3779">Be van-e jelentkezve</text><polygon fill="#A80036" points="275,233.5859,285,237.5859,275,241.5859,279,237.5859" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="171" x2="281" y1="237.5859" y2="237.5859"/><rect fill="#FFFFFF" filter="url(#f1fszligg04o01)" height="42.7031" style="stroke: #000000; stroke-width: 2.0;" width="117" x="231.5" y="245.5859"/><polygon fill="#EEEEEE" points="231.5,245.5859,293.5,245.5859,293.5,253.5859,283.5,263.5859,231.5,263.5859,231.5,245.5859" style="stroke: #000000; stroke-width: 2.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="244.5" y="261.0811">ref</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="59" x="262.5" y="281.0811">Jogosult-e</text><line style="stroke: #A80036; stroke-width: 1.0;" x1="302" x2="344" y1="315.6406" y2="315.6406"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="344" x2="344" y1="315.6406" y2="328.6406"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="303" x2="344" y1="328.6406" y2="328.6406"/><polygon fill="#A80036" points="313,324.6406,303,328.6406,313,332.6406,309,328.6406" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="113" x="309" y="310.7842">Megjegyzés törlése</text><polygon fill="#A80036" points="182,384.9922,172,388.9922,182,392.9922,178,388.9922" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="176" x2="291" y1="388.9922" y2="388.9922"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="188" y="384.1357">Sikeres művelet</text><polygon fill="#A80036" points="16,415.3438,6,419.3438,16,423.3438,12,419.3438" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="165" y1="419.3438" y2="419.3438"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="22" y="414.4873">Sikeres művelet</text><!--MD5=[aa25b7fd0a33ef7549d59d84e7b10dbc]
+@startuml comment_delete
+!include utils.puml
+
+$apply_common_settings()
+
+!$comment_id = $var("megjegyzés azonosító")
+!$delete_comment = "Megjegyzés törlése"
+
+$mainframe($delete_comment)
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+
+note over w, anim: $logged_note
+
+[->w: $delete_comment \n($comment_id)
+    activate w
+
+    ref over w: $is_logged_in_ref
+
+    w -> anim
+        activate anim
+
+        ref over anim: $is_entitled_ref
+        
+        anim -> anim: $delete_comment
+            activate anim
+            deactivate anim
+
+        return $success()
+
+return $success()
+@enduml
+
+@startuml comment_delete
+hide empty description
+
+
+
+
+
+
+
+
+
+    autoactivate off
+    hide footbox
+
+
+    mainframe <b>sd</b> Megjegyzés törlése
+
+participant "w: Webszerver" as w
+participant "anim: \nAnimációkezelő" as anim
+
+note over w, anim: Minden tevékenység naplózva
+
+[->w: Megjegyzés törlése \n(<i>megjegyzés azonosító</i>)
+    activate w
+
+    ref over w: Be van-e jelentkezve
+
+    w -> anim
+        activate anim
+
+        ref over anim: Jogosult-e
+        
+        anim -> anim: Megjegyzés törlése
+            activate anim
+            deactivate anim
+
+        return Sikeres művelet
+
+return Sikeres művelet
+@enduml
+
+PlantUML version 1.2020.19(Mon Oct 12 17:10:01 CEST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: en
+Country: US
+--></g></svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="340px" preserveAspectRatio="none" style="width:445px;height:340px;" version="1.1" viewBox="0 0 445 340" width="445px" zoomAndPan="magnify"><defs><filter height="300%" id="f2a0cnemvbxrq" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#FFFFFF" filter="url(#f2a0cnemvbxrq)" height="323.2891" style="stroke: #000000; stroke-width: 1.0;" width="433.5" x="0" y="5"/><path d="M162,5 L162,15.6094 L152,25.6094 L0,25.6094 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="3" y="20.5332">sd</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="131" x="24" y="20.5332">Be van-e jelentkezve</text><rect fill="#FFFFFF" filter="url(#f2a0cnemvbxrq)" height="148.7578" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="152" y="159.5313"/><rect fill="#FFFFFF" filter="url(#f2a0cnemvbxrq)" height="30.3516" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="325" y="206.2344"/><rect fill="#FFFFFF" filter="url(#f2a0cnemvbxrq)" height="48.7031" style="stroke: #000000; stroke-width: 2.0;" width="217" x="8" y="251.5859"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="157" x2="157" y1="86.8281" y2="317.2891"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="329.5" x2="329.5" y1="86.8281" y2="317.2891"/><rect fill="#FEFECE" filter="url(#f2a0cnemvbxrq)" height="31.6094" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="102" y="50.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="92" x="109" y="71.752">w: Webszerver</text><rect fill="#FEFECE" filter="url(#f2a0cnemvbxrq)" height="49.2188" style="stroke: #A80036; stroke-width: 1.5;" width="183" x="236.5" y="32.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="32" x="312" y="54.1426">auth:</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="169" x="243.5" y="71.752">Authentikációs komponens</text><rect fill="#FFFFFF" filter="url(#f2a0cnemvbxrq)" height="148.7578" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="152" y="159.5313"/><rect fill="#FFFFFF" filter="url(#f2a0cnemvbxrq)" height="30.3516" style="stroke: #A80036; stroke-width: 1.0;" width="10" x="325" y="206.2344"/><path d="M85,101.8281 L85,127.8281 L401,127.8281 L401,111.8281 L391,101.8281 L85,101.8281 " fill="#FBFB77" filter="url(#f2a0cnemvbxrq)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M391,101.8281 L391,111.8281 L401,111.8281 L391,101.8281 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="150.75" y="120.3232">Minden tevékenység naplózva</text><polygon fill="#A80036" points="140,155.5313,150,159.5313,140,163.5313,144,159.5313" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="5" x2="146" y1="159.5313" y2="159.5313"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="121" x="12" y="154.6748">Felhasználói művelet</text><polygon fill="#A80036" points="313,202.2344,323,206.2344,313,210.2344,317,206.2344" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0;" x1="162" x2="319" y1="206.2344" y2="206.2344"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="107" x="169" y="185.0264">Be van jelentkezve</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="4" x="169" y="201.3779">(</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="129" x="173" y="201.3779">felhasználói azonosító</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="11" x="302" y="201.3779">)?</text><polygon fill="#A80036" points="173,232.5859,163,236.5859,173,240.5859,169,236.5859" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="167" x2="329" y1="236.5859" y2="236.5859"/><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="94" x="179" y="231.7295">bejelentkezett-e</text><path d="M8,251.5859 L69,251.5859 L69,259.5859 L59,269.5859 L8,269.5859 L8,251.5859 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="48.7031" style="stroke: #000000; stroke-width: 2.0;" width="217" x="8" y="251.5859"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="16" x="23" y="266.0811">alt</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="4" x="84" y="265.0049">[</text><text fill="#000000" font-family="sans-serif" font-size="11" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="87" x="88" y="265.0049">bejelentkezett-e</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="42" x="178" y="265.0049">== NEM]</text><polygon fill="#A80036" points="16,288.2891,6,292.2891,16,296.2891,12,292.2891" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="10" x2="151" y1="292.2891" y2="292.2891"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="106" x="22" y="287.4326">Sikertelen művelet</text><!--MD5=[fce48ace1f2e3b72534b4daf4f3d57c9]
+@startuml logged_in
+!include utils.puml
+
+$apply_common_settings()
+
+$mainframe($is_logged_in_ref)
+
+participant "w: Webszerver" as w
+participant "auth:\nAuthentikációs komponens" as auth
+
+note over w, auth: $logged_note
+
+!$logged_in = $var("bejelentkezett-e")
+
+[->w: Felhasználói művelet
+activate w
+    w -> auth: Be van jelentkezve $eol()($user_id)?
+        activate auth
+        return $logged_in
+
+    alt $logged_in == NEM
+        w- ->[ : $fail()
+    end
+@enduml
+
+@startuml logged_in
+hide empty description
+
+
+
+
+
+
+
+
+
+    autoactivate off
+    hide footbox
+
+    mainframe <b>sd</b> Be van-e jelentkezve
+
+participant "w: Webszerver" as w
+participant "auth:\nAuthentikációs komponens" as auth
+
+note over w, auth: Minden tevékenység naplózva
+
+
+[->w: Felhasználói művelet
+activate w
+    w -> auth: Be van jelentkezve \n(<i>felhasználói azonosító</i>)?
+        activate auth
+        return <i>bejelentkezett-e</i>
+
+    alt <i>bejelentkezett-e</i> == NEM
+        w- ->[ : Sikertelen művelet
+    end
+@enduml
+
+PlantUML version 1.2020.19(Mon Oct 12 17:10:01 CEST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: en
+Country: US
+--></g></svg>

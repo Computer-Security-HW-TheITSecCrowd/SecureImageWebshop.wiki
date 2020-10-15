@@ -1,4 +1,4 @@
-@startuml Upload animation
+@startuml anim_upload
 !include utils.puml
 
 $apply_common_settings()
@@ -8,6 +8,8 @@ $mainframe("Animáció feltöltése")
 participant "w: Webszerver" as w
 participant "anim: \nAnimációkezelő" as anim
 participant "p: Parser" as p
+
+note over w, p: $logged_note
 
 !$caff_file = $var("CAFF fájl")
 !$valid = $var("valid-e")

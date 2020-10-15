@@ -81,15 +81,17 @@ Bejelentkezés után, annak megfelelően, hogy a felhasználó vásárló vagy a
 
 Végezetül a funkcionális követelmények alapján elkészítettük a use case diagramokat:
 
-TODO INSERT use-case
+![Vásárló use case diagram](images/customer_use_case.png)
 
-TODO INSERT use-case
+---
+
+![Adminisztrátor use case diagram](images/admin_use_case.png)
 
 ### Biztonsági követelmények és célok
 
 A funkcionális követelmények alapján felrajzoltuk a rendszer és környezetének kapcsolatát (ld. előző ábrák). A rendszert vásárlók és adminisztrátorok fogják használni. A tőlük érkező kérések potenciális veszélyt jelentenek, mivel azokat nem tudjuk kontrollálni. Ezt jelzi az ábrán a piros szaggatott vonal. A rendszer kétféle adatot tárol: egyrészt a rendszer felhasználásának szempontjából üzleti értéket képviselő CAFF fájlok adatait, másrészt pedig a felhasználók személyes adatait (felhasználónév, jelszó, jogosultságok). Ahhoz, hogy a vásárlók hozzáférjenek a saját animációikhoz, a rendszernek össze kell tudnia kötni a vásárlókat és az animációkat.
 
-TODO Ábra 3: A rendszer és környezete
+![Rendszer és környezete](images/rendszer_kornyezete.png)
 
 A fenti megfontolások alapján megfogalmazott biztonsági követelmények:
 
@@ -145,7 +147,7 @@ Ami a fizikai asseteket illeti, a rendszer futtatásához és üzemeltetéséhez
 
 Végül a logikai assetek meghatározásához megterveztük a use case-ek megvalósításához szükséges adatfolyamot (ld. Ábra 4).
 
-TODO Ábra 4: A rendszer adatfolyam ábrája
+![Adatfolyam diagram](images/adatfolyam.png)
 
 A rendszer funkcióit csak regisztráció és bejelentkezés után tudják elérni a felhasználók, ennek érdekében egy autentikációs komponens kerül megvalósításra. Ez a komponens a felhasználói adatokat elkéri a felhasználói adatbázisból, vagy éppen új adatokat ír az adatbázisba.
 
@@ -188,7 +190,7 @@ A funkcionális és biztonsági követelmények alapján elkészítettük a rend
 
 ### A rendszer struktúrája
 
-TODO Ábra 5: A rendszer kiterjesztett komponens diagram-ja
+![A rendszer kiterjesztett komponens diagram-ja](images/extended_component.png)
 
 A rendszerünk számos komponensből áll, amelyeket az 5. ábra szemléltet egy komponens diagram formájában. A felhasználóknak összesen 10 interfész áll rendelkezésükre a rendszerrel való interakciók lebonyolítására:
 
@@ -211,7 +213,47 @@ A komponens diagramot továbbá kiegészítettük a biztonsági követelmények 
 
 A rendszer viselkedésének megtervezésekor egy-egy informális szekvencia diagramot készítettünk az adatfolyam diagramból kiindulva.
 
-**&lt;INSERT sequence diagrams>**
+![Registration](images/registration.svg)
+
+---
+
+![Login](images/login.svg)
+
+---
+
+![Is user logged in?](images/logged_in.svg)
+
+---
+
+![Is user entitled?](images/entitled.svg)
+
+---
+
+![Buy animation](images/anim_buy.svg)
+
+---
+
+![Disable animation](images/anim_disable.svg)
+
+---
+
+![Download animation](images/anim_download.svg)
+
+---
+
+![Look at an animation](images/anim_buy.svg)
+
+---
+
+![Search in the animations](images/anim_search.svg)
+
+---
+
+![Upload an animation](images/anim_upload.svg)
+
+---
+
+![Delete a comment](images/comment_delete.svg)
 
 ## Tesztelési tervek
 
