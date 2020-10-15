@@ -81,13 +81,13 @@ Bejelentkezés után, annak megfelelően, hogy a felhasználó vásárló vagy a
 
 Végezetül a funkcionális követelmények alapján elkészítettük a use case diagramokat:
 
-![Vásárló use case diagram](images/customer_use_case.png)
+<img src="images/customer_use_case.png" alt="Vásárló use case diagram" style="zoom: 50%;" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-Árba 1: Vásárlóhoz tartozó use case-ek
+Ábra 1: Vásárlóhoz tartozó use case-ek
 
 ---
 
-![Adminisztrátor use case diagram](images/admin_use_case.png)
+<img src="images/admin_use_case.png" alt="Adminisztrátor use case diagram" style="zoom: 67%;" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 Ábra 2: Adminisztrátorhoz tartozó use case-ek
 
@@ -95,7 +95,7 @@ Végezetül a funkcionális követelmények alapján elkészítettük a use case
 
 A funkcionális követelmények alapján felrajzoltuk a rendszer és környezetének kapcsolatát (ld. előző ábrák). A rendszert vásárlók és adminisztrátorok fogják használni. A tőlük érkező kérések potenciális veszélyt jelentenek, mivel azokat nem tudjuk kontrollálni. Ezt jelzi az ábrán a piros szaggatott vonal. A rendszer kétféle adatot tárol: egyrészt a rendszer felhasználásának szempontjából üzleti értéket képviselő CAFF fájlok adatait, másrészt pedig a felhasználók személyes adatait (felhasználónév, jelszó, jogosultságok). Ahhoz, hogy a vásárlók hozzáférjenek a saját animációikhoz, a rendszernek össze kell tudnia kötni a vásárlókat és az animációkat.
 
-![Rendszer és környezete](images/rendszer_kornyezete.png)
+<img src="images/rendszer_kornyezete.png" alt="Rendszer és környezete" style="zoom:67%;" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 Ábra 3: A rendszer és környezete
 
@@ -251,7 +251,7 @@ A rendszer viselkedésének megtervezésekor egy-egy informális szekvencia diag
 
 ---
 
-![Look at an animation](images/anim_buy.svg)
+![Look at an animation](images/anim_look.svg)
 
 ---
 
@@ -264,6 +264,10 @@ A rendszer viselkedésének megtervezésekor egy-egy informális szekvencia diag
 ---
 
 ![Delete a comment](images/comment_delete.svg)
+
+---
+
+![Add a comment](images/comment_add.svg)
 
 ## Tesztelési tervek
 
