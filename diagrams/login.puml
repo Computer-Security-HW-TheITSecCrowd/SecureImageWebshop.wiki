@@ -3,7 +3,7 @@
 !include utils.puml
 $apply_common_settings()
 
-$mainframe("Bejelentjezés")
+$mainframe("Bejelentkezés")
 
 participant "auth:\nAuthentikációs komponens" as auth
 participant "f:\nFelhasználói adatkezelő" as f
