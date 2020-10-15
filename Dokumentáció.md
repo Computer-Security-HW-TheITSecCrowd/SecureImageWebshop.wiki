@@ -83,17 +83,21 @@ Végezetül a funkcionális követelmények alapján elkészítettük a use case
 
 ![Vásárló use case diagram](images/customer_use_case.png)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-Ábra 1: Adminisztrátorhoz tartozó use case-ek
+Árba 1: Vásárlóhoz tartozó use case-ek
 
 ---
 
 ![Adminisztrátor use case diagram](images/admin_use_case.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Ábra 2: Adminisztrátorhoz tartozó use case-ek
 
 ### Biztonsági követelmények és célok
 
 A funkcionális követelmények alapján felrajzoltuk a rendszer és környezetének kapcsolatát (ld. előző ábrák). A rendszert vásárlók és adminisztrátorok fogják használni. A tőlük érkező kérések potenciális veszélyt jelentenek, mivel azokat nem tudjuk kontrollálni. Ezt jelzi az ábrán a piros szaggatott vonal. A rendszer kétféle adatot tárol: egyrészt a rendszer felhasználásának szempontjából üzleti értéket képviselő CAFF fájlok adatait, másrészt pedig a felhasználók személyes adatait (felhasználónév, jelszó, jogosultságok). Ahhoz, hogy a vásárlók hozzáférjenek a saját animációikhoz, a rendszernek össze kell tudnia kötni a vásárlókat és az animációkat.
 
 ![Rendszer és környezete](images/rendszer_kornyezete.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Ábra 3: A rendszer és környezete
 
 A fenti megfontolások alapján megfogalmazott biztonsági követelmények:
 
@@ -150,6 +154,8 @@ Ami a fizikai asseteket illeti, a rendszer futtatásához és üzemeltetéséhez
 Végül a logikai assetek meghatározásához megterveztük a use case-ek megvalósításához szükséges adatfolyamot (ld. Ábra 4).
 
 ![Adatfolyam diagram](images/adatfolyam.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Ábra 4: A rendszer adatfolyam ábrája
 
 A rendszer funkcióit csak regisztráció és bejelentkezés után tudják elérni a felhasználók, ennek érdekében egy autentikációs komponens kerül megvalósításra. Ez a komponens a felhasználói adatokat elkéri a felhasználói adatbázisból, vagy éppen új adatokat ír az adatbázisba.
 
@@ -193,6 +199,8 @@ A funkcionális és biztonsági követelmények alapján elkészítettük a rend
 ### A rendszer struktúrája
 
 ![A rendszer kiterjesztett komponens diagram-ja](images/extended_component.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Ábra 5: A rendszer kiterjesztett komponens diagram-ja
 
 A rendszerünk számos komponensből áll, amelyeket az 5. ábra szemléltet egy komponens diagram formájában. A felhasználóknak összesen 10 interfész áll rendelkezésükre a rendszerrel való interakciók lebonyolítására:
 
