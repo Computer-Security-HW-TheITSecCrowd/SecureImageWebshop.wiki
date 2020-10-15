@@ -42,6 +42,9 @@ note over auth, f: $logged_note
 
         auth -> f: Adatok mentése
             activate f
+                f -> f: Mentés
+                activate f
+                deactivate f
             return
         deactivate auth
 
