@@ -6,6 +6,8 @@ $apply_common_settings()
 !$user_id = $var("felhasználói azonosító")
 !$file_id = $var("fájl azonosító")
 
+$mainframe("Animáció letöltése")
+
 participant "w: Webszerver" as w
 participant "k: Képkezelő" as k
 
