@@ -1,4 +1,4 @@
-# Biztonságos animált Kép Webáruház (BKW)
+# Biztonságos animáltKép Webáruház (BKW)
 
 ## Bevezetés
 

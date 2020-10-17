@@ -1,5 +1,7 @@
-Welcome to the SecureImageWebshop wiki!
+# SecureImageWebshop wiki
 
-A dokumentáció elérhető [ezen](./Dokumentáció) a Wiki Pagen.
+A házi feladat "Tervezés" részéhez a dokumentáció elérhető [ezen](./Dokumentáció) a Wiki Pagen.
 
-Az UML szekvencia diagrammok a `.wiki` repo-ban a `/diagrams` mappában találhatóak.
+### Megjegyzés
+
+Az UML szekvencia diagrammokat PlantUML segítségével készítettük el, a `.puml` fájlokat a `.wiki` repo-ban a `/diagrams` mappában lehet megtalálni.
