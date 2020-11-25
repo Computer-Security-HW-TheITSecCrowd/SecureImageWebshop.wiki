@@ -93,11 +93,12 @@ A natív komponens fázisban elkészített forráskódot a jobb átláthatóság
 - Az egyik probléma a string és int típusok *parse*-olásánál volt, ahol elfelejtettük ellenőrizni, hogy a foglalandó méret nem nagyobb-e alapból, mint az egész adat mérete.
 - A másik hibánk a *noexcept* kulcsó hibás használata miatt adódott. Nem fordítottunk ugyanis figyelmet a kivétel kaszkádos hatására. Mivel olyan függvényben keletkezett kivétel, amit később egy *noexcept*-tel jelölt függvényben hívtunk meg, így az általunk dobott kivételt a környezet detektálta (és terminálta a programot) a mi kivételkezelésünk helyett.
 
-*Megjegyzés:* A *Valgrind* ás az *AFL* fuzzer résznél látható képek már a módosított forrsákódú komponens tesztelése köszben készültek.
+*Megjegyzés:* A *Valgrind* ás az *AFL* fuzzer résznél látható képek már a módosított forráskódú komponens tesztelése köszben készültek.
 
 ### Kommunikáció
 
-*TODO: Peti*
+A Parser komponens és az  általános feladatokat ellátó Backend komponens mind Docker konténerben fut, ahol egy közös hálózaton kommunikálnak (`bkw-network`). A külvilág felé csak a Backend publikál portot.
+A Parser és a Backend komponens közti kommunikáció megvalósításához a gRPC framework-öt használtunk Protobuf sorosítással, amivel így gyors és megbízható kommunikáció.
 
 
 
