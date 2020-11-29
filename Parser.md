@@ -15,12 +15,6 @@ Az *Parser* megfelelő tesztelése elengedhetetlen a biztonsági és a funkcion�
 
 A natív komponens tesztelése nem a második fázisban történt, mivel a beadási információkból számunkra nem következett, hogy ezeket is akkor kellett volna elkészítenünk.
 
-### SonarCloud
-
-A kód statikus ellenőrzésére SonarQube eszközt alkalmaztuk. Azonban a SonarQube-ot érdems felhőben hosztolni, mert így könnyebben tudja követni a forráskód változásait. Ezért mi a SonarCloud-ot használtuk, amely egy ingyenesen használható tool.
-
-[![sonarcloud](images/sonarcloud.svg)](https://sonarcloud.io/dashboard?id=Computer-Security-HW-TheITSecCrowd_SecureImageWebshop)
-
 ### Valgrind
 
 A *Parser* komponensen memóriaszivárgások detektálására a ***Valgrind** tool*-t használtuk a következő paraméterezéssel:
